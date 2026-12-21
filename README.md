@@ -6,6 +6,11 @@ Man rät Epoche, Herkunftsland und Künstler; mit jedem Versuch zoomt das Bild w
 Die Punkte richten sich danach, wie nah man zeitlich, geografisch und beim Künstler lag.
 Danach zeigt eine kurze Infokarte das Kunstwerk und seinen historischen Kontext.
 
+## Projekt starten
+Da JavaScript ES-Module (`type="module"`) genutzt werden, muss das Projekt über einen lokalen Webserver gestartet werden (nicht direkt per Doppelklick / `file://`):
+- VS Code: Extension *Live Server* nutzen → Rechtsklick auf `index.html` → *Open with Live Server*
+- Alternativ per Terminal: Im Projektordner `python -m http.server 8000` ausführen und `http://localhost:8000` im Browser öffnen.
+
 ## Struktur & aktueller Stand
 - index.html: Startseite mit Modus-Auswahl (Classic / Casual) und Navigation zur Galerie
 - pages/game.html: Spielansicht mit Zoom-Stufen, Eingabeformular, Leaderboard und Auflösungsbox
