@@ -27,15 +27,23 @@
       </ol>
     </section>
 
-    <button type="button">Country:</button>
-    <button type="button">Date:</button>
-    <button type="button">Material:</button>
-    <button type="button">Dimensions:</button>
-    <button type="button">Submit</button>
+    <form id="guess-form">
+      <input type="text" id="country" name="country" placeholder="Country" aria-label="Country">
 
-    <h2>Bonus</h2>
-    <button type="button">Artist:</button>
-    <button type="button">Title:</button>
+      <input type="number" id="date" name="date" placeholder="Date" aria-label="Date">
+
+      <input type="text" id="material" name="material" placeholder="Material" aria-label="Material">
+
+      <input type="text" id="dimensions" name="dimensions" placeholder="Dimensions" aria-label="Dimensions">
+
+      <h2>Bonus</h2>
+      <input type="text" id="artist" name="artist" placeholder="Artist" aria-label="Artist">
+
+      <input type="text" id="title" name="title" placeholder="Title" aria-label="Title">
+
+      <!-- TO BE IMPLEMENTED: Submit-Funktion (Eingaben prüfen, Punkte berechnen) -->
+      <button type="submit">Submit</button>
+    </form>
   </main>
   <script type="module" src="../js/game/game.js"></script>
 </body>
