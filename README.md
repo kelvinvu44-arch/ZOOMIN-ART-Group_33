@@ -6,6 +6,18 @@ Man rät Epoche, Herkunftsland und Künstler; mit jedem Versuch zoomt das Bild w
 Die Punkte richten sich danach, wie nah man zeitlich, geografisch und beim Künstler lag.
 Danach zeigt eine kurze Infokarte das Kunstwerk und seinen historischen Kontext.
 
+## Struktur & aktueller Stand
+- index.html: Startseite mit Modus-Auswahl (Classic / Casual) und Navigation zur Galerie
+- pages/game.html: – Spielansicht mit Zoom-Stufen, Eingabeformular, Leaderboard und Auflösungsbox
+- pages/gallery.html – Übersicht bisher gespielter Kunstwerke inkl. Sortierauswahl
+- css/ & js/: Getrennte Styles für Menü, Spiel (zoom.js, scoring.js, game.js), Galerie und API
+
+In Bearbeitung: 
+- Anbindung der Metropolitan Museum of Art API, 
+- Punkteberechnung nach zeitlicher/geografischer Nähe
+- Speichern via localStorage
+- Design
+
 ## Team
 
 Kelvin, Max, Tahar, Zaid
