@@ -8,8 +8,8 @@ Danach zeigt eine kurze Infokarte das Kunstwerk und seinen historischen Kontext.
 
 ## Struktur & aktueller Stand
 - index.html: Startseite mit Modus-Auswahl (Classic / Casual) und Navigation zur Galerie
-- pages/game.html: – Spielansicht mit Zoom-Stufen, Eingabeformular, Leaderboard und Auflösungsbox
-- pages/gallery.html – Übersicht bisher gespielter Kunstwerke inkl. Sortierauswahl
+- pages/game.html: Spielansicht mit Zoom-Stufen, Eingabeformular, Leaderboard und Auflösungsbox
+- pages/gallery.html: Übersicht bisher gespielter Kunstwerke inkl. Sortierauswahl
 - css/ & js/: Getrennte Styles für Menü, Spiel (zoom.js, scoring.js, game.js), Galerie und API
 
 In Bearbeitung: 
