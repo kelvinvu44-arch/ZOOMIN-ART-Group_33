@@ -6,12 +6,13 @@ let currentAttempt = 0;
 
 const imgEl = document.getElementById("painting-img");
 const statusEl = document.getElementById("status-text");
-const submitBtn = document.getElementById("submit-btn");
+const guessForm = document.getElementById("guess-form");
 const resultBox = document.getElementById("result-box");
 
 applyZoom(imgEl, currentAttempt);
 
-submitBtn?.addEventListener("click", () => {
+guessForm?.addEventListener("submit", (e) => {
+  e.preventDefault();
   currentAttempt++;
 
   if (currentAttempt < MAX_ATTEMPTS) {
@@ -20,7 +21,8 @@ submitBtn?.addEventListener("click", () => {
   } else {
     applyZoom(imgEl, MAX_ATTEMPTS - 1);
     statusEl.textContent = "Runde beendet!";
-    submitBtn.disabled = true;
+    const submitBtn = guessForm.querySelector('button[type="submit"]');
+    if (submitBtn) submitBtn.disabled = true;
     resultBox.hidden = false;
   }
 });
