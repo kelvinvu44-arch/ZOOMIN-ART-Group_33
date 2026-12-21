@@ -1,1 +1,4 @@
-/* TO BE IMPLEMENTED */
+header { margin-bottom: 16px; }
+main { display: flex; flex-wrap: wrap; gap: 16px; }
+figure { margin: 0; border: 1px solid #ccc; padding: 8px; }
+main > p { width: 100%; }

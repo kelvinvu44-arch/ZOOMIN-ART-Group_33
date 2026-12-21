@@ -1,2 +1,9 @@
-body { font-family: sans-serif; margin: 0; padding: 16px; }
-nav { display: flex; gap: 12px; margin-bottom: 20px; }
+#login-btn { position: absolute; top: 16px; left: 16px; padding: 8px 10px; cursor: pointer; }
+main { max-width: 520px; margin: 60px auto 0; text-align: center; }
+h1 { font-size: 64px; line-height: 0.95; margin: 0 0 16px; letter-spacing: 2px; }
+.tagline { display: inline-block; border: 1px solid #333; border-radius: 8px; padding: 6px 16px; margin: 0 0 36px; }
+.menu-grid { display: flex; justify-content: center; align-items: flex-start; gap: 20px; }
+.menu-left { display: flex; flex-direction: column; gap: 12px; }
+.frame-btn { display: block; width: 160px; padding: 18px 12px; border: 4px double #333; text-decoration: none; color: inherit; font-weight: bold; }
+.mode-card { width: 140px; padding: 14px 10px; border: 1px solid #333; background: none; cursor: pointer; text-align: left; }
+.mode-card small { display: block; margin-top: 10px; padding-top: 6px; border-top: 1px solid #999; }

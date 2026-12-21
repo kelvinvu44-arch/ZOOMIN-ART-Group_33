@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <title>ZoomInArt</title>
@@ -7,15 +7,22 @@
   <link rel="stylesheet" href="./css/menu.css">
 </head>
 <body>
-  <nav>
-    <a href="./index.html">Menü</a>
-    <a href="./pages/game.html">Spiel</a>
-    <a href="./pages/gallery.html">Galerie</a>
-  </nav>
+  <button id="login-btn" type="button">LOGIN</button>
+
   <main>
-    <h1>ZoomInArt</h1>
-    <p>(Grundgerüst)</p>
-    <p>TO BE IMPLEMENTED: Daily Streak, Regeln, Start-Button etc...</p>
+    <h1>ZOOMIN<br>ART</h1>
+    <p class="tagline">The daily Art-history guessing game</p>
+
+    <div class="menu-grid">
+      <div class="menu-left">
+        <a id="start-btn" class="frame-btn" href="./pages/game.html">CLASSIC MODE</a>
+        <a class="frame-btn" href="./pages/gallery.html">YOUR GALLERY</a>
+      </div>
+      <button id="mode-btn" class="mode-card" type="button">
+        CHANGE GAME MODE
+        <small id="mode-label">Current: Classic</small>
+      </button>
+    </div>
   </main>
   <script src="./js/menu.js"></script>
 </body>
